@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>鲨鱼配音试听</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px 18px calc(32px + env(safe-area-inset-bottom));
+        background: #0b2b3b;
+        color: #fff;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        line-height: 1.5;
+      }
+      h1 { font-size: 22px; margin: 0 0 6px; }
+      p { margin: 0 0 18px; opacity: 0.85; font-size: 15px; }
+      .line { font-style: italic; opacity: 0.7; font-size: 14px; margin-bottom: 22px; }
+      section {
+        background: rgba(255, 255, 255, 0.07);
+        border-radius: 14px;
+        padding: 14px 14px 6px;
+        margin-bottom: 16px;
+      }
+      h2 { font-size: 18px; margin: 0 0 10px; }
+      .row { margin-bottom: 12px; }
+      .row b { display: inline-block; min-width: 2.2em; color: #ffcf6e; }
+      .row span { font-size: 14px; opacity: 0.85; }
+      audio { width: 100%; margin-top: 4px; }
+    </style>
+  </head>
+  <body>
+    <h1>鲨鱼配音试听</h1>
+    <p>同一句台词，3 个声音 × 3 种处理。听完告诉我你喜欢哪个编号就行（比如"A3"）。建议戴耳机或用外放大声听，低音手机小喇叭不太明显。</p>
+    <div class="line">"Hmph. You again? I wasn't waiting for you. I was just... floating here. Tap the glass one more time, human. I dare you. ...Fine. You can stay."</div>
+
+    <section>
+      <h2>A · Adam</h2>
+      <div class="row"><b>A1</b><span>原声</span><audio controls preload="none" src="adam-raw.mp3"></audio></div>
+      <div class="row"><b>A2</b><span>低沉（降 3 个半音 + 一点低吼）</span><audio controls preload="none" src="adam-deep.mp3"></audio></div>
+      <div class="row"><b>A3</b><span>海怪（降 5 个半音 + 低吼 + 沙哑 + 水下回声）</span><audio controls preload="none" src="adam-monster.mp3"></audio></div>
+    </section>
+
+    <section>
+      <h2>B · Brian</h2>
+      <div class="row"><b>B1</b><span>原声</span><audio controls preload="none" src="brian-raw.mp3"></audio></div>
+      <div class="row"><b>B2</b><span>低沉</span><audio controls preload="none" src="brian-deep.mp3"></audio></div>
+      <div class="row"><b>B3</b><span>海怪</span><audio controls preload="none" src="brian-monster.mp3"></audio></div>
+    </section>
+
+    <section>
+      <h2>C · George</h2>
+      <div class="row"><b>C1</b><span>原声</span><audio controls preload="none" src="george-raw.mp3"></audio></div>
+      <div class="row"><b>C2</b><span>低沉</span><audio controls preload="none" src="george-deep.mp3"></audio></div>
+      <div class="row"><b>C3</b><span>海怪</span><audio controls preload="none" src="george-monster.mp3"></audio></div>
+    </section>
+
+    <p>（等 API 密钥补上"声音设计"权限后，这里还会多 3 个专门设计出来的海怪声音 D/E/F。）</p>
+  </body>
+</html>
